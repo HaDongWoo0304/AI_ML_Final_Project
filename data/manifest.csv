@@ -1,0 +1,22 @@
+﻿video_id,class_name,split,video_path,youtube_url,subject_id,session_id,camera_angle,start_s,end_s,notes
+squat_train_01,squat,train,data/videos/squat/train_01.mp4,,FILL_PERSON_ID,FILL_SESSION_ID,FILL_ANGLE,,,원본 Squat/스쿼트1.mov; h264_remux; 수행자·세션 확인 필요
+squat_train_02,squat,train,data/videos/squat/train_02.mp4,,FILL_PERSON_ID,FILL_SESSION_ID,FILL_ANGLE,,,원본 Squat/스쿼트2.mov; h264_remux; 수행자·세션 확인 필요; 영상 중 점프 동작 확인: 일반 스쿼트 데이터 적합성 검토
+squat_train_03,squat,train,data/videos/squat/train_03.mp4,,FILL_PERSON_ID,FILL_SESSION_ID,FILL_ANGLE,,,원본 Squat/스쿼트3.mov; h264_remux; 수행자·세션 확인 필요
+squat_train_04,squat,train,data/videos/squat/train_04.mp4,,FILL_PERSON_ID,FILL_SESSION_ID,FILL_ANGLE,,,원본 Squat/스쿼트4.mov; h264_remux; 수행자·세션 확인 필요
+squat_train_05,squat,train,data/videos/squat/train_05.mp4,,FILL_PERSON_ID,FILL_SESSION_ID,FILL_ANGLE,,,원본 Squat/스쿼트5.mp4; h264_remux; 수행자·세션 확인 필요
+squat_val_01,squat,val,data/videos/squat/val_01.mp4,,FILL_PERSON_ID,FILL_SESSION_ID,FILL_ANGLE,,,원본 Squat/스쿼트6.mp4; h264_remux; 수행자·세션 확인 필요
+lunge_train_01,lunge,train,data/videos/lunge/train_01.mp4,,FILL_PERSON_ID,FILL_SESSION_ID,FILL_ANGLE,,,원본 Lunge/런지1.mov; h264_remux; 수행자·세션 확인 필요
+lunge_train_02,lunge,train,data/videos/lunge/train_02.mp4,,FILL_PERSON_ID,FILL_SESSION_ID,FILL_ANGLE,,,원본 Lunge/런지2.mov; h264_remux; 수행자·세션 확인 필요
+lunge_train_03,lunge,train,data/videos/lunge/train_03.mp4,,FILL_PERSON_ID,FILL_SESSION_ID,FILL_ANGLE,,,원본 Lunge/런지3.mov; h264_remux; 수행자·세션 확인 필요; 상단에 운동 설명용 그림 오버레이 존재
+lunge_train_04,lunge,train,data/videos/lunge/train_04.mp4,,FILL_PERSON_ID,FILL_SESSION_ID,FILL_ANGLE,,,원본 Lunge/런지4.mov; h264_remux; 수행자·세션 확인 필요
+lunge_train_05,lunge,train,data/videos/lunge/train_05.mp4,,FILL_PERSON_ID,FILL_SESSION_ID,FILL_ANGLE,,,원본 Lunge/런지5.mov; h264_remux; 수행자·세션 확인 필요
+lunge_val_01,lunge,val,data/videos/lunge/val_01.mp4,,FILL_PERSON_ID,FILL_SESSION_ID,FILL_ANGLE,,,원본 Lunge/런지6.mp4; av1_to_h264; 수행자·세션 확인 필요
+hip_hinge_train_01,hip_hinge,train,data/videos/hip_hinge/train_01.mp4,,FILL_PERSON_ID,FILL_SESSION_ID,FILL_ANGLE,,,원본 Hip Hinge/힙힌지1.mov; h264_remux; 수행자·세션 확인 필요
+hip_hinge_train_02,hip_hinge,train,data/videos/hip_hinge/train_02.mp4,,FILL_PERSON_ID,FILL_SESSION_ID,FILL_ANGLE,,,원본 Hip Hinge/힙힌지2.mov; h264_remux; 수행자·세션 확인 필요
+hip_hinge_train_03,hip_hinge,train,data/videos/hip_hinge/train_03.mp4,,FILL_PERSON_ID,FILL_SESSION_ID,FILL_ANGLE,,,원본 Hip Hinge/힙힌지3.mov; h264_remux; 수행자·세션 확인 필요
+hip_hinge_train_04,hip_hinge,train,data/videos/hip_hinge/train_04.mp4,,FILL_PERSON_ID,FILL_SESSION_ID,FILL_ANGLE,,,원본 Hip Hinge/힙힌지4.mov; h264_remux; 수행자·세션 확인 필요
+hip_hinge_train_05,hip_hinge,train,data/videos/hip_hinge/train_05.mp4,,FILL_PERSON_ID,FILL_SESSION_ID,FILL_ANGLE,,,원본 Hip Hinge/힙힌지5.mp4; h264_remux; 수행자·세션 확인 필요
+hip_hinge_val_01,hip_hinge,val,data/videos/hip_hinge/val_01.mp4,,FILL_PERSON_ID,FILL_SESSION_ID,FILL_ANGLE,,,원본 Hip Hinge/힙힌지6.mp4; h264_remux; 수행자·세션 확인 필요
+squat_test_01,squat,test,data/videos/squat/test_01.mp4,,FILL_PERSON_ID,FILL_SESSION_ID,FILL_ANGLE,,,
+lunge_test_01,lunge,test,data/videos/lunge/test_01.mp4,,FILL_PERSON_ID,FILL_SESSION_ID,FILL_ANGLE,,,
+hip_hinge_test_01,hip_hinge,test,data/videos/hip_hinge/test_01.mp4,,FILL_PERSON_ID,FILL_SESSION_ID,FILL_ANGLE,,,

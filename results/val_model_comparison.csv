@@ -1,0 +1,4 @@
+﻿model,checkpoint,split,windows,videos,window_accuracy,window_macro_f1,video_accuracy,video_macro_f1,best_epoch
+baseline_mlp,best,val,74,3,0.7837837837837838,0.768518518518011,1.0,0.9999999999984999,11
+feature_mlp,best,val,74,3,0.9864864864864865,0.9787045252878267,1.0,0.9999999999984999,12
+temporal_cnn,best,val,74,3,1.0,0.9999999999994497,1.0,0.9999999999984999,2

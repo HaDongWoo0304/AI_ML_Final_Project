@@ -1,0 +1,16 @@
+{
+  "model": "temporal_cnn",
+  "checkpoint": "best",
+  "split": "test",
+  "windows": 40,
+  "videos": 3,
+  "window_accuracy": 0.9,
+  "window_macro_f1": 0.8655462184868267,
+  "video_accuracy": 1.0,
+  "video_macro_f1": 0.9999999999984999,
+  "best_epoch": 2,
+  "split_validation_warnings": [
+    "Original video identity unavailable; edited copies cannot be ruled out for: squat_test_01, lunge_test_01, hip_hinge_test_01",
+    "Performer/session independence is not fully verified: 21/21 videos have unknown subject_id or session_id."
+  ]
+}

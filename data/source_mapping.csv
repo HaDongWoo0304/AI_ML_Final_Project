@@ -1,0 +1,19 @@
+﻿source,project_path,class,split,processing
+Squat/스쿼트1.mov,data/videos/squat/train_01.mp4,squat,train,h264_remux
+Squat/스쿼트2.mov,data/videos/squat/train_02.mp4,squat,train,h264_remux
+Squat/스쿼트3.mov,data/videos/squat/train_03.mp4,squat,train,h264_remux
+Squat/스쿼트4.mov,data/videos/squat/train_04.mp4,squat,train,h264_remux
+Squat/스쿼트5.mp4,data/videos/squat/train_05.mp4,squat,train,h264_remux
+Squat/스쿼트6.mp4,data/videos/squat/val_01.mp4,squat,val,h264_remux
+Lunge/런지1.mov,data/videos/lunge/train_01.mp4,lunge,train,h264_remux
+Lunge/런지2.mov,data/videos/lunge/train_02.mp4,lunge,train,h264_remux
+Lunge/런지3.mov,data/videos/lunge/train_03.mp4,lunge,train,h264_remux
+Lunge/런지4.mov,data/videos/lunge/train_04.mp4,lunge,train,h264_remux
+Lunge/런지5.mov,data/videos/lunge/train_05.mp4,lunge,train,h264_remux
+Lunge/런지6.mp4,data/videos/lunge/val_01.mp4,lunge,val,av1_to_h264
+Hip Hinge/힙힌지1.mov,data/videos/hip_hinge/train_01.mp4,hip_hinge,train,h264_remux
+Hip Hinge/힙힌지2.mov,data/videos/hip_hinge/train_02.mp4,hip_hinge,train,h264_remux
+Hip Hinge/힙힌지3.mov,data/videos/hip_hinge/train_03.mp4,hip_hinge,train,h264_remux
+Hip Hinge/힙힌지4.mov,data/videos/hip_hinge/train_04.mp4,hip_hinge,train,h264_remux
+Hip Hinge/힙힌지5.mp4,data/videos/hip_hinge/train_05.mp4,hip_hinge,train,h264_remux
+Hip Hinge/힙힌지6.mp4,data/videos/hip_hinge/val_01.mp4,hip_hinge,val,h264_remux

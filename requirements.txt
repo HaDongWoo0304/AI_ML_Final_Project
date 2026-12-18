@@ -1,0 +1,6 @@
+# Reproduction environment verified with the keypoints-only pipeline.
+# Tested Python version: 3.13.5; PyTorch build used: 2.10.0+cpu.
+# This is NOT a pip freeze from the original author's Windows ai_class environment.
+numpy==2.3.5
+torch==2.10.0
+matplotlib==3.10.8

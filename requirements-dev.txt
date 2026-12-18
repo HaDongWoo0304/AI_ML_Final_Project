@@ -1,0 +1,3 @@
+# Optional: automated project tests.
+-r requirements.txt
+pytest==9.0.2

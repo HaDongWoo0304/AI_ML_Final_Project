@@ -1,0 +1,5 @@
+# Optional: create NPZ from MP4 using MediaPipe. NOT used by the GitHub reproduction path.
+# MediaPipe compatibility may require a separate Python 3.10-3.12 environment.
+mediapipe==0.10.21
+opencv-python==4.11.0.86
+pytubefix==10.2.1

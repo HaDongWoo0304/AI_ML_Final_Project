@@ -1,0 +1,12 @@
+{
+  "model": "feature_mlp",
+  "checkpoint": "best",
+  "split": "val",
+  "windows": 74,
+  "videos": 3,
+  "window_accuracy": 0.9864864864864865,
+  "window_macro_f1": 0.9787045252878267,
+  "video_accuracy": 1.0,
+  "video_macro_f1": 0.9999999999984999,
+  "best_epoch": 12
+}

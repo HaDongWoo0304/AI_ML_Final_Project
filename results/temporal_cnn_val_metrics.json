@@ -1,0 +1,12 @@
+{
+  "model": "temporal_cnn",
+  "checkpoint": "best",
+  "split": "val",
+  "windows": 74,
+  "videos": 3,
+  "window_accuracy": 1.0,
+  "window_macro_f1": 0.9999999999994497,
+  "video_accuracy": 1.0,
+  "video_macro_f1": 0.9999999999984999,
+  "best_epoch": 2
+}
